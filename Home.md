@@ -1,16 +1,23 @@
-Code it!
+# Code it!
 
-Estilo de jogo: Educativo/Puzzle
+### Game style
+Educational / Puzzle
 
-Resumo: O jogo consiste em ensinar a programação básica em um cenário 2D em 3ª pessoa, na qual o personagem deverá resolver uma série de desafios para poder passar a fase. O jogo se passa em fases com vários cômodos de um prédio, em cada cômodo há um desafio relacionado a programação na qual em cada cômodo há um computador e uma dica. O computador terá um ou mais desafios, onde após solucioná-lo abrirá uma porta ou desligará uma câmera. A cada cômodo os desafios vão ficando cada vez mais difíceis e juntando as dicas dos desafios anteriores. Em cada fase é temporizado 5 minutos que o personagem terá para resolver todos os desafios, no final de cada fase terá um desafio maior que contém tudo que foi aprendido nos computadores anteriores.
+### Resume
+This game consists of teaching basic programming in a 2D scenario in 3rd person, in which the character must solve a series of challenges in order to pass the level.
 
-Público alvo: todosx'
+The game goes through phases with several construction methods, in each code there is a challenge related to programming in which type of code there is a computer and a tip.
 
-História:
+The computer will have one or more challenges, where after solving it, it will open a door or turn off a camera. In each room the challenges are getting more and more difficult and adding the tips of the previous challenges. In each phase, the character will have 5 minutes to solve all the challenges, at the end of each phase he will have a bigger challenge that contains everything that was learned in the previous computers.
 
-Principais regras do jogo:
+### Target public
+All users interested in learning Java Script.
 
-• Especificações do jogo:
+### History
+
+### Main rules of the game
+
+- Especificações do jogo:
 – número de fases;
 
 ?
@@ -81,3 +88,16 @@ Press the `SHIFT` key to make the character **RUN**.<br/>
 – descrição de layout do jogo;
 – definição de fases;
 – definição visual do jogo;
+
+• Sonorização:
+– definição das músicas nos menus;
+– definição das músicas nas fases;
+– definição dos efeitos sonoros de menu e outros;
+– definição dos efeitos sonoros de jogo (nas fases);
+
+• Desenvolvimento:
+– tempo de desenvolvimento;
+– alocação de pessoal;
+– cronograma;
+– metas;
+Entregar hoje
